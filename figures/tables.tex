@@ -1,0 +1,94 @@
+% Q1a
+\begin{tabular}{lrrrrr}\toprule
+Model & Params & Train & Val & Test & Gap \\\midrule
+mlp-clean & 1.71M & 86.3 & 56.5 & 56.1 & 29.7 \\
+mlp-reg & 1.71M & 59.1 & 55.9 & 56.9 & 3.2 \\
+mlp-pixperm & 1.71M & 70.0 & 55.9 & 55.9 & 14.1 \\
+cnn-clean & 1.61M & 100.0 & 86.2 & 85.2 & 13.8 \\
+\bottomrule\end{tabular}
+
+% Q1b
+\begin{tabular}{lrrrrrr}\toprule
+Noise & Best-val ep & Val & Mem. then & Ep 50\% mem & Final val & Final mem \\\midrule
+0 & 34 & 53.5 & 0.0 & None & 52.5 & 0.0 \\
+0.4 & 6 & 45.7 & 10.1 & 22 & 34.3 & 81.9 \\
+\bottomrule\end{tabular}
+
+% Q2
+\begin{tabular}{lrrrrr}\toprule
+Model & Condition & Params & Val & Test & ECE \\\midrule
+MLP & clean & 1.71M & 56.5 & 56.1 & 0.178 \\
+CNN & clean & 1.61M & 86.2 & 85.2 & 0.083 \\
+MLP & pixperm & 1.71M & 55.9 & 55.9 & 0.102 \\
+CNN & pixperm & 1.61M & 54.9 & 55.6 & 0.094 \\
+MLP & patch8 & 1.71M & 38.2 & 38.3 & 0.013 \\
+CNN & patch8 & 1.61M & 73.6 & 73.3 & 0.034 \\
+\bottomrule\end{tabular}
+
+% Q3a
+\begin{tabular}{lrrr}\toprule
+k & Bottleneck & Params & Val MSE \\\midrule
+2 & 32 & 332,613 & 0.01299 \\
+16 & 256 & 336,211 & 0.00269 \\
+128 & 2048 & 364,995 & 0.00129 \\
+selected k=128 &  & test MSE & 0.00128 \\
+\bottomrule\end{tabular}
+
+% Q3b
+\begin{tabular}{lrrr}\toprule
+Classifier input & Test acc & MSE to clean & ECE \\\midrule
+clean & 85.2 & 0.00000 & 0.083 \\
+noisy & 41.1 & 0.00930 & 0.451 \\
+AE(noisy) & 64.2 & 0.00286 & 0.230 \\
+DAE(noisy) & 65.9 & 0.00238 & 0.215 \\
+AE(clean) & 75.3 & 0.00128 & 0.149 \\
+DAE(clean) & 68.3 & 0.00177 & 0.194 \\
+\bottomrule\end{tabular}
+
+% Q3c
+\begin{tabular}{lrrrr}\toprule
+Encoder & Size & Test MSE & Probe acc & 20-NN acc \\\midrule
+AE k=2 & 32 & 0.01286 & 32.3 & 41.6 \\
+AE k=16 & 256 & 0.00266 & 41.5 & 44.2 \\
+AE k=128 & 2048 & 0.00128 & 50.7 & 43.3 \\
+DAE k=128 & 2048 & 0.00177 & 53.1 & 46.3 \\
+raw pixels & 3072 & 0.00000 & 37.1 & 34.8 \\
+\bottomrule\end{tabular}
+
+% Q4a
+\begin{tabular}{lrrrr}\toprule
+Kernel & C & Train & Val & SV frac \\\midrule
+linear & 0.001 & 100.0 & 85.8 & 0.288 \\
+linear & 0.01 & 100.0 & 85.9 & 0.174 \\
+linear & 0.1 & 100.0 & 85.9 & 0.173 \\
+linear & 1 & 100.0 & 85.9 & 0.173 \\
+linear & 10 & 100.0 & 85.9 & 0.173 \\
+linear & 100 & 100.0 & 85.9 & 0.173 \\
+poly & 0.001 & 99.8 & 84.9 & 0.855 \\
+poly & 0.01 & 100.0 & 86.2 & 0.476 \\
+poly & 0.1 & 100.0 & 86.0 & 0.249 \\
+poly & 1 & 100.0 & 86.0 & 0.231 \\
+poly & 10 & 100.0 & 86.0 & 0.231 \\
+poly & 100 & 100.0 & 86.0 & 0.231 \\
+rbf & 0.001 & 99.6 & 84.6 & 1.000 \\
+rbf & 0.01 & 100.0 & 85.7 & 0.907 \\
+rbf & 0.1 & 100.0 & 86.2 & 0.499 \\
+rbf & 1 & 100.0 & 86.1 & 0.319 \\
+rbf & 10 & 100.0 & 86.1 & 0.318 \\
+rbf & 100 & 100.0 & 86.1 & 0.318 \\
+selected rbf & 0.1 & test & 85.06 &  \\
+\bottomrule\end{tabular}
+
+% Q4c
+\begin{tabular}{lrrr}\toprule
+Method & K & Val NMI & Val ARI \\\midrule
+kmeans & 5 & 0.575 & 0.442 \\
+kmeans & 10 & 0.720 & 0.709 \\
+kmeans & 15 & 0.674 & 0.613 \\
+kmeans & 20 & 0.649 & 0.490 \\
+gmm & 5 & 0.605 & 0.468 \\
+gmm & 10 & 0.725 & 0.710 \\
+gmm & 15 & 0.687 & 0.609 \\
+gmm & 20 & 0.650 & 0.502 \\
+\bottomrule\end{tabular}
+
