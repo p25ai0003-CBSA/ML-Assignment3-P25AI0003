@@ -1,0 +1,562 @@
+{
+  "selection": [
+    {
+      "method": "kmeans",
+      "k": 5,
+      "val_nmi": 0.5748334871284908,
+      "val_ari": 0.4424905606093961,
+      "val_silhouette": 0.09886843051931046
+    },
+    {
+      "method": "kmeans",
+      "k": 10,
+      "val_nmi": 0.7204317934496626,
+      "val_ari": 0.7093775461818845,
+      "val_silhouette": 0.11243337727965869
+    },
+    {
+      "method": "kmeans",
+      "k": 15,
+      "val_nmi": 0.6736162200213688,
+      "val_ari": 0.6128851469080175,
+      "val_silhouette": 0.09163257135617305
+    },
+    {
+      "method": "kmeans",
+      "k": 20,
+      "val_nmi": 0.6485070071893754,
+      "val_ari": 0.49040747495269443,
+      "val_silhouette": 0.06203930548781075
+    },
+    {
+      "method": "gmm",
+      "k": 5,
+      "val_nmi": 0.6045009305960652,
+      "val_ari": 0.467759933950866,
+      "val_silhouette": 0.09648758961590555
+    },
+    {
+      "method": "gmm",
+      "k": 10,
+      "val_nmi": 0.7246934389701692,
+      "val_ari": 0.7102493370289669,
+      "val_silhouette": 0.10813628304851676
+    },
+    {
+      "method": "gmm",
+      "k": 15,
+      "val_nmi": 0.6873585093216127,
+      "val_ari": 0.6093962459099634,
+      "val_silhouette": 0.06414697413604907
+    },
+    {
+      "method": "gmm",
+      "k": 20,
+      "val_nmi": 0.6495963657030462,
+      "val_ari": 0.50200607317914,
+      "val_silhouette": 0.038309438040412945
+    }
+  ],
+  "selected": {
+    "method": "gmm",
+    "k": 10,
+    "val_nmi": 0.7246934389701692,
+    "val_ari": 0.7102493370289669,
+    "val_silhouette": 0.10813628304851676
+  },
+  "rule": "highest validation NMI (labels never used for fitting)",
+  "test_ari": 0.6936002812883509,
+  "test_nmi": 0.710145995277398,
+  "test_contingency": [
+    [
+      15,
+      7,
+      7,
+      1,
+      862,
+      34,
+      21,
+      10,
+      40,
+      3
+    ],
+    [
+      41,
+      1,
+      910,
+      2,
+      12,
+      14,
+      11,
+      2,
+      5,
+      2
+    ],
+    [
+      2,
+      39,
+      0,
+      30,
+      44,
+      2,
+      51,
+      57,
+      766,
+      9
+    ],
+    [
+      2,
+      30,
+      1,
+      92,
+      6,
+      4,
+      767,
+      40,
+      48,
+      10
+    ],
+    [
+      0,
+      17,
+      1,
+      6,
+      6,
+      6,
+      50,
+      855,
+      36,
+      23
+    ],
+    [
+      0,
+      6,
+      0,
+      768,
+      6,
+      0,
+      147,
+      33,
+      23,
+      17
+    ],
+    [
+      2,
+      878,
+      2,
+      7,
+      3,
+      2,
+      49,
+      19,
+      35,
+      3
+    ],
+    [
+      4,
+      0,
+      0,
+      28,
+      7,
+      1,
+      45,
+      37,
+      17,
+      861
+    ],
+    [
+      13,
+      2,
+      7,
+      2,
+      35,
+      913,
+      13,
+      4,
+      9,
+      2
+    ],
+    [
+      882,
+      2,
+      41,
+      1,
+      27,
+      10,
+      20,
+      4,
+      5,
+      8
+    ]
+  ],
+  "cluster_to_class": [
+    9,
+    6,
+    1,
+    5,
+    0,
+    8,
+    3,
+    4,
+    2,
+    7
+  ],
+  "cluster_majority_test_acc": 0.8462,
+  "svm_test_acc": 0.8506,
+  "per_class": [
+    {
+      "class": "airplane",
+      "svm_recall": 0.883,
+      "cluster_recall": 0.862
+    },
+    {
+      "class": "automobile",
+      "svm_recall": 0.922,
+      "cluster_recall": 0.91
+    },
+    {
+      "class": "bird",
+      "svm_recall": 0.771,
+      "cluster_recall": 0.766
+    },
+    {
+      "class": "cat",
+      "svm_recall": 0.718,
+      "cluster_recall": 0.767
+    },
+    {
+      "class": "deer",
+      "svm_recall": 0.841,
+      "cluster_recall": 0.855
+    },
+    {
+      "class": "dog",
+      "svm_recall": 0.795,
+      "cluster_recall": 0.768
+    },
+    {
+      "class": "frog",
+      "svm_recall": 0.888,
+      "cluster_recall": 0.878
+    },
+    {
+      "class": "horse",
+      "svm_recall": 0.874,
+      "cluster_recall": 0.861
+    },
+    {
+      "class": "ship",
+      "svm_recall": 0.915,
+      "cluster_recall": 0.913
+    },
+    {
+      "class": "truck",
+      "svm_recall": 0.899,
+      "cluster_recall": 0.882
+    }
+  ],
+  "top_disagreement_pairs": [
+    {
+      "pair": "cat-dog",
+      "cluster_overlap": 0.3065091680944783,
+      "svm_confusion_rate": 0.113,
+      "disagreement": 0.19350916809447832
+    },
+    {
+      "pair": "bird-cat",
+      "cluster_overlap": 0.13757751486110278,
+      "svm_confusion_rate": 0.0465,
+      "disagreement": 0.09107751486110278
+    },
+    {
+      "pair": "bird-deer",
+      "cluster_overlap": 0.12098550507653619,
+      "svm_confusion_rate": 0.045,
+      "disagreement": 0.07598550507653619
+    },
+    {
+      "pair": "cat-deer",
+      "cluster_overlap": 0.11366852892067153,
+      "svm_confusion_rate": 0.042,
+      "disagreement": 0.07166852892067152
+    },
+    {
+      "pair": "airplane-bird",
+      "cluster_overlap": 0.10579390624626199,
+      "svm_confusion_rate": 0.036,
+      "disagreement": 0.069793906246262
+    }
+  ],
+  "all_pairs": [
+    {
+      "pair": "cat-dog",
+      "cluster_overlap": 0.3065091680944783,
+      "svm_confusion_rate": 0.113,
+      "disagreement": 0.19350916809447832
+    },
+    {
+      "pair": "bird-cat",
+      "cluster_overlap": 0.13757751486110278,
+      "svm_confusion_rate": 0.0465,
+      "disagreement": 0.09107751486110278
+    },
+    {
+      "pair": "bird-deer",
+      "cluster_overlap": 0.12098550507653619,
+      "svm_confusion_rate": 0.045,
+      "disagreement": 0.07598550507653619
+    },
+    {
+      "pair": "cat-deer",
+      "cluster_overlap": 0.11366852892067153,
+      "svm_confusion_rate": 0.042,
+      "disagreement": 0.07166852892067152
+    },
+    {
+      "pair": "airplane-bird",
+      "cluster_overlap": 0.10579390624626199,
+      "svm_confusion_rate": 0.036,
+      "disagreement": 0.069793906246262
+    },
+    {
+      "pair": "cat-frog",
+      "cluster_overlap": 0.09821773883666615,
+      "svm_confusion_rate": 0.0345,
+      "disagreement": 0.06371773883666615
+    },
+    {
+      "pair": "bird-frog",
+      "cluster_overlap": 0.09557491630358758,
+      "svm_confusion_rate": 0.0355,
+      "disagreement": 0.060074916303587585
+    },
+    {
+      "pair": "bird-dog",
+      "cluster_overlap": 0.08375570043330142,
+      "svm_confusion_rate": 0.029,
+      "disagreement": 0.05475570043330143
+    },
+    {
+      "pair": "automobile-truck",
+      "cluster_overlap": 0.09215827660940029,
+      "svm_confusion_rate": 0.039,
+      "disagreement": 0.05315827660940029
+    },
+    {
+      "pair": "cat-horse",
+      "cluster_overlap": 0.0717266356346934,
+      "svm_confusion_rate": 0.0235,
+      "disagreement": 0.048226635634693406
+    },
+    {
+      "pair": "airplane-ship",
+      "cluster_overlap": 0.07869804887308494,
+      "svm_confusion_rate": 0.0325,
+      "disagreement": 0.04619804887308494
+    },
+    {
+      "pair": "deer-horse",
+      "cluster_overlap": 0.0735923254007344,
+      "svm_confusion_rate": 0.0305,
+      "disagreement": 0.043092325400734405
+    },
+    {
+      "pair": "dog-horse",
+      "cluster_overlap": 0.06565649999665452,
+      "svm_confusion_rate": 0.024,
+      "disagreement": 0.041656499996654515
+    },
+    {
+      "pair": "deer-dog",
+      "cluster_overlap": 0.061818897031731636,
+      "svm_confusion_rate": 0.021,
+      "disagreement": 0.04081889703173164
+    },
+    {
+      "pair": "airplane-truck",
+      "cluster_overlap": 0.04954055646721475,
+      "svm_confusion_rate": 0.0215,
+      "disagreement": 0.028040556467214754
+    },
+    {
+      "pair": "deer-frog",
+      "cluster_overlap": 0.04638358985652864,
+      "svm_confusion_rate": 0.0195,
+      "disagreement": 0.026883589856528643
+    },
+    {
+      "pair": "bird-horse",
+      "cluster_overlap": 0.039460932951636184,
+      "svm_confusion_rate": 0.0135,
+      "disagreement": 0.025960932951636186
+    },
+    {
+      "pair": "airplane-cat",
+      "cluster_overlap": 0.03596073386989964,
+      "svm_confusion_rate": 0.014,
+      "disagreement": 0.02196073386989964
+    },
+    {
+      "pair": "cat-truck",
+      "cluster_overlap": 0.026227719358732183,
+      "svm_confusion_rate": 0.0055,
+      "disagreement": 0.02072771935873218
+    },
+    {
+      "pair": "dog-frog",
+      "cluster_overlap": 0.028062289688557753,
+      "svm_confusion_rate": 0.008,
+      "disagreement": 0.020062289688557753
+    },
+    {
+      "pair": "ship-truck",
+      "cluster_overlap": 0.027450906757147522,
+      "svm_confusion_rate": 0.011,
+      "disagreement": 0.016450906757147523
+    },
+    {
+      "pair": "automobile-ship",
+      "cluster_overlap": 0.024389358462202606,
+      "svm_confusion_rate": 0.01,
+      "disagreement": 0.014389358462202606
+    },
+    {
+      "pair": "cat-ship",
+      "cluster_overlap": 0.020766012648198627,
+      "svm_confusion_rate": 0.008,
+      "disagreement": 0.012766012648198627
+    },
+    {
+      "pair": "airplane-dog",
+      "cluster_overlap": 0.015322763836933088,
+      "svm_confusion_rate": 0.003,
+      "disagreement": 0.01232276383693309
+    },
+    {
+      "pair": "airplane-deer",
+      "cluster_overlap": 0.02241932642089373,
+      "svm_confusion_rate": 0.0105,
+      "disagreement": 0.011919326420893729
+    },
+    {
+      "pair": "horse-truck",
+      "cluster_overlap": 0.015429822820382421,
+      "svm_confusion_rate": 0.0045,
+      "disagreement": 0.01092982282038242
+    },
+    {
+      "pair": "airplane-automobile",
+      "cluster_overlap": 0.023205157197867803,
+      "svm_confusion_rate": 0.0125,
+      "disagreement": 0.010705157197867802
+    },
+    {
+      "pair": "automobile-cat",
+      "cluster_overlap": 0.014304963826366174,
+      "svm_confusion_rate": 0.004,
+      "disagreement": 0.010304963826366174
+    },
+    {
+      "pair": "bird-ship",
+      "cluster_overlap": 0.01604797240792222,
+      "svm_confusion_rate": 0.0065,
+      "disagreement": 0.009547972407922222
+    },
+    {
+      "pair": "airplane-frog",
+      "cluster_overlap": 0.015090432952378316,
+      "svm_confusion_rate": 0.006,
+      "disagreement": 0.009090432952378316
+    },
+    {
+      "pair": "airplane-horse",
+      "cluster_overlap": 0.014383651924765786,
+      "svm_confusion_rate": 0.0055,
+      "disagreement": 0.008883651924765786
+    },
+    {
+      "pair": "bird-truck",
+      "cluster_overlap": 0.012052685107591795,
+      "svm_confusion_rate": 0.0035,
+      "disagreement": 0.008552685107591796
+    },
+    {
+      "pair": "deer-ship",
+      "cluster_overlap": 0.01298695247557065,
+      "svm_confusion_rate": 0.006,
+      "disagreement": 0.00698695247557065
+    },
+    {
+      "pair": "frog-horse",
+      "cluster_overlap": 0.008303707381115515,
+      "svm_confusion_rate": 0.0025,
+      "disagreement": 0.005803707381115514
+    },
+    {
+      "pair": "automobile-bird",
+      "cluster_overlap": 0.007470804592564914,
+      "svm_confusion_rate": 0.002,
+      "disagreement": 0.005470804592564914
+    },
+    {
+      "pair": "deer-truck",
+      "cluster_overlap": 0.006711000114662401,
+      "svm_confusion_rate": 0.0015,
+      "disagreement": 0.0052110001146624015
+    },
+    {
+      "pair": "frog-truck",
+      "cluster_overlap": 0.006382230208561808,
+      "svm_confusion_rate": 0.002,
+      "disagreement": 0.0043822302085618076
+    },
+    {
+      "pair": "dog-truck",
+      "cluster_overlap": 0.006162159784567858,
+      "svm_confusion_rate": 0.002,
+      "disagreement": 0.004162159784567858
+    },
+    {
+      "pair": "dog-ship",
+      "cluster_overlap": 0.0056467886650351205,
+      "svm_confusion_rate": 0.0015,
+      "disagreement": 0.004146788665035121
+    },
+    {
+      "pair": "automobile-dog",
+      "cluster_overlap": 0.0048286624949042695,
+      "svm_confusion_rate": 0.001,
+      "disagreement": 0.0038286624949042695
+    },
+    {
+      "pair": "frog-ship",
+      "cluster_overlap": 0.005934961329497916,
+      "svm_confusion_rate": 0.0025,
+      "disagreement": 0.0034349613294979158
+    },
+    {
+      "pair": "horse-ship",
+      "cluster_overlap": 0.004908107470907332,
+      "svm_confusion_rate": 0.002,
+      "disagreement": 0.0029081074709073323
+    },
+    {
+      "pair": "automobile-deer",
+      "cluster_overlap": 0.004581708845689064,
+      "svm_confusion_rate": 0.002,
+      "disagreement": 0.002581708845689064
+    },
+    {
+      "pair": "automobile-frog",
+      "cluster_overlap": 0.004507952094245247,
+      "svm_confusion_rate": 0.002,
+      "disagreement": 0.002507952094245247
+    },
+    {
+      "pair": "automobile-horse",
+      "cluster_overlap": 0.003423405873680133,
+      "svm_confusion_rate": 0.001,
+      "disagreement": 0.002423405873680133
+    }
+  ]
+}

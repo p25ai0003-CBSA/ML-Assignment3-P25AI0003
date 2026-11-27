@@ -1,0 +1,46 @@
+{
+  "table": [
+    {
+      "model": "mlp_clean",
+      "params": 1708810,
+      "best_epoch": 13,
+      "train_acc_at_best": 0.8627111111111111,
+      "val_acc": 0.5654000043869019,
+      "test_acc": 0.5608000159263611,
+      "gap_train_minus_val": 0.29731110672420924
+    },
+    {
+      "model": "mlp_reg",
+      "params": 1708810,
+      "best_epoch": 19,
+      "train_acc_at_best": 0.5911777777777778,
+      "val_acc": 0.5594000220298767,
+      "test_acc": 0.5687999725341797,
+      "gap_train_minus_val": 0.03177775574790109
+    },
+    {
+      "model": "mlp_pixperm",
+      "params": 1708810,
+      "best_epoch": 8,
+      "train_acc_at_best": 0.7003555555555555,
+      "val_acc": 0.5591999888420105,
+      "test_acc": 0.5593000054359436,
+      "gap_train_minus_val": 0.141155566713545
+    },
+    {
+      "model": "cnn_clean",
+      "params": 1608522,
+      "best_epoch": 11,
+      "train_acc_at_best": 1.0,
+      "val_acc": 0.8615999817848206,
+      "test_acc": 0.8522999882698059,
+      "gap_train_minus_val": 0.13840001821517944
+    }
+  ],
+  "summary": {
+    "cnn_minus_mlp": 0.2914999723434448,
+    "regularisation_gain": 0.007999956607818604,
+    "fraction_of_gap_closed_by_regularisation": 0.027444107604899074,
+    "pixperm_minus_clean_for_mlp": -0.0015000104904174805
+  }
+}

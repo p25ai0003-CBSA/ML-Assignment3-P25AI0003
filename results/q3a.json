@@ -1,0 +1,25 @@
+{
+  "rows": [
+    {
+      "k": 2,
+      "code_size": 32,
+      "params": 332613,
+      "val_mse": 0.012987676076591015
+    },
+    {
+      "k": 16,
+      "code_size": 256,
+      "params": 336211,
+      "val_mse": 0.002692614682018757
+    },
+    {
+      "k": 128,
+      "code_size": 2048,
+      "params": 364995,
+      "val_mse": 0.0012851239880546927
+    }
+  ],
+  "selected_k": 128,
+  "rule": "lowest validation MSE",
+  "selected_test_mse": 0.0012756767682731152
+}

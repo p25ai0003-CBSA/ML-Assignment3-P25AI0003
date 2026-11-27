@@ -1,0 +1,257 @@
+{
+  "selected": {
+    "kernel": "rbf",
+    "C": 0.1,
+    "val_acc": 0.8624
+  },
+  "pairs": [
+    {
+      "pair": "cat-dog",
+      "class_ids": [
+        3,
+        5
+      ],
+      "test_confusions": {
+        "cat->dog": 113,
+        "dog->cat": 113
+      },
+      "binary_test_acc": 0.8505,
+      "agreement_with_multiclass_svm": 1.0,
+      "n_support_vectors": 585,
+      "sv_fraction": 0.2925,
+      "fraction_sv_at_bound": 0.7931623931623931,
+      "train_points_on_wrong_side": 0,
+      "test_inside_margin": 0.574,
+      "test_errors_inside_margin": 0.9431438127090301,
+      "centroid_distance": 10.079934766946128,
+      "mean_class_spread": 13.319084107388566,
+      "separation_ratio": 0.7568038977510798
+    },
+    {
+      "pair": "bird-cat",
+      "class_ids": [
+        2,
+        3
+      ],
+      "test_confusions": {
+        "bird->cat": 43,
+        "cat->bird": 50
+      },
+      "binary_test_acc": 0.912,
+      "agreement_with_multiclass_svm": 1.0,
+      "n_support_vectors": 450,
+      "sv_fraction": 0.225,
+      "fraction_sv_at_bound": 0.7866666666666666,
+      "train_points_on_wrong_side": 0,
+      "test_inside_margin": 0.492,
+      "test_errors_inside_margin": 0.9602272727272727,
+      "centroid_distance": 12.45129342663024,
+      "mean_class_spread": 13.42097198031329,
+      "separation_ratio": 0.9277490069195112
+    },
+    {
+      "pair": "bird-deer",
+      "class_ids": [
+        2,
+        4
+      ],
+      "test_confusions": {
+        "bird->deer": 48,
+        "deer->bird": 42
+      },
+      "binary_test_acc": 0.9285,
+      "agreement_with_multiclass_svm": 1.0,
+      "n_support_vectors": 463,
+      "sv_fraction": 0.2315,
+      "fraction_sv_at_bound": 0.7451403887688985,
+      "train_points_on_wrong_side": 0,
+      "test_inside_margin": 0.472,
+      "test_errors_inside_margin": 0.9440559440559441,
+      "centroid_distance": 11.956993618672685,
+      "mean_class_spread": 13.242536147881225,
+      "separation_ratio": 0.9029232380525369
+    }
+  ],
+  "all_pairs": {
+    "airplane-automobile": {
+      "separation_ratio": 1.1587089163643767,
+      "test_confusions": 25
+    },
+    "airplane-bird": {
+      "separation_ratio": 0.8939800361433443,
+      "test_confusions": 72
+    },
+    "airplane-cat": {
+      "separation_ratio": 1.089263942413434,
+      "test_confusions": 28
+    },
+    "airplane-deer": {
+      "separation_ratio": 1.0616329508477198,
+      "test_confusions": 21
+    },
+    "airplane-dog": {
+      "separation_ratio": 1.215958760982976,
+      "test_confusions": 6
+    },
+    "airplane-frog": {
+      "separation_ratio": 1.273847921675087,
+      "test_confusions": 12
+    },
+    "airplane-horse": {
+      "separation_ratio": 1.153096935563419,
+      "test_confusions": 11
+    },
+    "airplane-ship": {
+      "separation_ratio": 1.0752907739127486,
+      "test_confusions": 65
+    },
+    "airplane-truck": {
+      "separation_ratio": 1.1640817452931989,
+      "test_confusions": 43
+    },
+    "automobile-bird": {
+      "separation_ratio": 1.2260908413577138,
+      "test_confusions": 4
+    },
+    "automobile-cat": {
+      "separation_ratio": 1.2111594833525254,
+      "test_confusions": 8
+    },
+    "automobile-deer": {
+      "separation_ratio": 1.274532126638015,
+      "test_confusions": 4
+    },
+    "automobile-dog": {
+      "separation_ratio": 1.2551881289375553,
+      "test_confusions": 2
+    },
+    "automobile-frog": {
+      "separation_ratio": 1.2812571461038815,
+      "test_confusions": 4
+    },
+    "automobile-horse": {
+      "separation_ratio": 1.2853069394411791,
+      "test_confusions": 2
+    },
+    "automobile-ship": {
+      "separation_ratio": 1.2162270973778733,
+      "test_confusions": 20
+    },
+    "automobile-truck": {
+      "separation_ratio": 1.037551519356757,
+      "test_confusions": 78
+    },
+    "bird-cat": {
+      "separation_ratio": 0.9277490069195112,
+      "test_confusions": 93
+    },
+    "bird-deer": {
+      "separation_ratio": 0.9029232380525369,
+      "test_confusions": 90
+    },
+    "bird-dog": {
+      "separation_ratio": 0.9849040359454235,
+      "test_confusions": 58
+    },
+    "bird-frog": {
+      "separation_ratio": 0.988236982330824,
+      "test_confusions": 71
+    },
+    "bird-horse": {
+      "separation_ratio": 1.0592822741211656,
+      "test_confusions": 27
+    },
+    "bird-ship": {
+      "separation_ratio": 1.1861685759012444,
+      "test_confusions": 13
+    },
+    "bird-truck": {
+      "separation_ratio": 1.2531517372162713,
+      "test_confusions": 7
+    },
+    "cat-deer": {
+      "separation_ratio": 0.9145549022664369,
+      "test_confusions": 84
+    },
+    "cat-dog": {
+      "separation_ratio": 0.7568038977510798,
+      "test_confusions": 226
+    },
+    "cat-frog": {
+      "separation_ratio": 0.9805203398572517,
+      "test_confusions": 69
+    },
+    "cat-horse": {
+      "separation_ratio": 1.044749799068636,
+      "test_confusions": 47
+    },
+    "cat-ship": {
+      "separation_ratio": 1.173308114751198,
+      "test_confusions": 16
+    },
+    "cat-truck": {
+      "separation_ratio": 1.1641711427511428,
+      "test_confusions": 11
+    },
+    "deer-dog": {
+      "separation_ratio": 1.0228734956323442,
+      "test_confusions": 42
+    },
+    "deer-frog": {
+      "separation_ratio": 1.0232595843218515,
+      "test_confusions": 39
+    },
+    "deer-horse": {
+      "separation_ratio": 0.9472565408062483,
+      "test_confusions": 61
+    },
+    "deer-ship": {
+      "separation_ratio": 1.2191604384138437,
+      "test_confusions": 12
+    },
+    "deer-truck": {
+      "separation_ratio": 1.2527402178647797,
+      "test_confusions": 3
+    },
+    "dog-frog": {
+      "separation_ratio": 1.1277562348198074,
+      "test_confusions": 16
+    },
+    "dog-horse": {
+      "separation_ratio": 1.0134219619554095,
+      "test_confusions": 48
+    },
+    "dog-ship": {
+      "separation_ratio": 1.2986252439695072,
+      "test_confusions": 3
+    },
+    "dog-truck": {
+      "separation_ratio": 1.230637911068591,
+      "test_confusions": 4
+    },
+    "frog-horse": {
+      "separation_ratio": 1.308798588353459,
+      "test_confusions": 5
+    },
+    "frog-ship": {
+      "separation_ratio": 1.3005191150463526,
+      "test_confusions": 5
+    },
+    "frog-truck": {
+      "separation_ratio": 1.314120591570367,
+      "test_confusions": 4
+    },
+    "horse-ship": {
+      "separation_ratio": 1.3552784387919852,
+      "test_confusions": 4
+    },
+    "horse-truck": {
+      "separation_ratio": 1.208303816314922,
+      "test_confusions": 9
+    },
+    "ship-truck": {
+      "separation_ratio": 1.2393972659565167,
+      "test_confusions": 22
+    }
+  }
+}

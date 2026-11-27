@@ -1,0 +1,49 @@
+{
+  "rows": [
+    {
+      "encoder": "AE k=2",
+      "code_size": 32,
+      "test_mse": 0.012863499112427235,
+      "probe_test_acc": 0.32339999079704285,
+      "probe_val_acc": 0.32339999079704285,
+      "probe_weight_decay": 0.01,
+      "knn20_test_acc": 0.415800005197525
+    },
+    {
+      "encoder": "AE k=16",
+      "code_size": 256,
+      "test_mse": 0.002659326884895563,
+      "probe_test_acc": 0.41519999504089355,
+      "probe_val_acc": 0.4074000120162964,
+      "probe_weight_decay": 0.0,
+      "knn20_test_acc": 0.44200000166893005
+    },
+    {
+      "encoder": "AE k=128",
+      "code_size": 2048,
+      "test_mse": 0.0012756767682731152,
+      "probe_test_acc": 0.5065000057220459,
+      "probe_val_acc": 0.49619999527931213,
+      "probe_weight_decay": 0.0,
+      "knn20_test_acc": 0.43320000171661377
+    },
+    {
+      "encoder": "DAE k=128",
+      "code_size": 2048,
+      "test_mse": 0.0017682764446362853,
+      "probe_test_acc": 0.5313000082969666,
+      "probe_val_acc": 0.5264000296592712,
+      "probe_weight_decay": 0.0,
+      "knn20_test_acc": 0.4632999897003174
+    },
+    {
+      "encoder": "raw pixels",
+      "code_size": 3072,
+      "test_mse": 0.0,
+      "probe_test_acc": 0.3709000051021576,
+      "probe_val_acc": 0.37700000405311584,
+      "probe_weight_decay": 0.01,
+      "knn20_test_acc": 0.3481999933719635
+    }
+  ]
+}
